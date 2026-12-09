@@ -23,6 +23,10 @@ export default function Home() {
             </span>
             <span className="text-sm font-semibold tracking-tight">KR Breach Archive</span>
           </a>
+          <span className="hidden items-center gap-2 md:flex">
+            <span className="h-4 w-px bg-line" aria-hidden="true" />
+            <span className="text-xs text-muted">한국 기업의 보안 침해·개인정보 유출 기록</span>
+          </span>
           <nav className="ml-auto flex items-center gap-2">
             <a
               href={`${REPO_URL}#readme`}
