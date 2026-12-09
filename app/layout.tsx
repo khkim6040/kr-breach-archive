@@ -4,6 +4,7 @@ import "./globals.css";
 const siteUrl = "https://github.com/khkim6040/kr-breach-archive";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kr-breach-archive.gwanho.com"),
   title: "한국 기업 보안 유출사고 아카이브 | KR Breach Archive",
   description:
     "한국 기업의 보안 침해·개인정보 유출 사고를 발생일, 유출 항목, 규모, 대응까지 한 파일씩 기록하는 오픈 아카이브.",
