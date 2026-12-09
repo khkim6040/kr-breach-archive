@@ -11,7 +11,7 @@ npm run validate   # schema check for data/incidents/*.json — run after any da
 ```
 
 - There is no test suite or linter. `npm run validate` is the only automated check for data; `npm run build` for code.
-- Vercel project `kr-breach-archive` is Git-connected: every push to `main` deploys to production (https://kr-breach-archive.vercel.app).
+- Vercel project `kr-breach-archive` is Git-connected: every push to `main` deploys to production (https://kr-breach-archive.gwanho.com; DNS for `gwanho.com` is on AWS Route 53, not Vercel).
 
 ## Architecture
 
