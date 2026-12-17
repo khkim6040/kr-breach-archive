@@ -24,6 +24,7 @@ export default function ArchiveClient({ incidents }: { incidents: Incident[] }) 
   const [sector, setSector] = useState("all");
   const [selectedItems, setSelectedItems] = useState<string[]>([]);
   const [showAllItems, setShowAllItems] = useState(false);
+  const [expandedIds, setExpandedIds] = useState<Set<string>>(() => new Set());
 
   const years = useMemo(
     () =>
@@ -111,6 +112,18 @@ export default function ArchiveClient({ incidents }: { incidents: Incident[] }) 
     setSelectedItems((current) =>
       current.includes(item) ? current.filter((value) => value !== item) : [...current, item],
     );
+  }
+
+  function toggleExpanded(id: string) {
+    setExpandedIds((current) => {
+      const next = new Set(current);
+      if (next.has(id)) {
+        next.delete(id);
+      } else {
+        next.add(id);
+      }
+      return next;
+    });
   }
 
   function resetFilters() {
@@ -313,29 +326,66 @@ export default function ArchiveClient({ incidents }: { incidents: Incident[] }) 
             id={incident.id}
             className="scroll-mt-40 overflow-hidden rounded-xl border border-line bg-surface"
           >
-            <header className="border-b border-line px-5 py-4 sm:px-6">
-              <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
+            <header
+              onClick={() => toggleExpanded(incident.id)}
+              className={`cursor-pointer px-5 py-4 sm:px-6 ${
+                expandedIds.has(incident.id) ? "border-b border-line" : ""
+              }`}
+            >
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-muted">
                 <time dateTime={incident.incidentDate} className="font-mono">
                   {formatDate(incident.incidentDate)}
                 </time>
                 <span aria-hidden="true">·</span>
                 <span>{incident.sector}</span>
                 <span
-                  className={`ml-auto rounded-full border px-2 py-0.5 text-[11px] font-medium ${severityStyles[incident.severity]}`}
+                  className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${severityStyles[incident.severity]}`}
                 >
                   {severityLabel(incident.severity)}
                 </span>
+                <button
+                  type="button"
+                  onClick={(event) => {
+                    event.stopPropagation();
+                    toggleExpanded(incident.id);
+                  }}
+                  aria-expanded={expandedIds.has(incident.id)}
+                  aria-controls={`incident-details-${incident.id}`}
+                  aria-label={`${incident.company} 상세 ${expandedIds.has(incident.id) ? "접기" : "보기"}`}
+                  className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-lg border border-line bg-page px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:text-fg"
+                >
+                  {expandedIds.has(incident.id) ? "접기" : "자세히 보기"}
+                  <svg
+                    viewBox="0 0 20 20"
+                    className={`h-3.5 w-3.5 transition-transform duration-200 ${
+                      expandedIds.has(incident.id) ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 7.5 5 5 5-5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </button>
               </div>
               <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
                 <h2 className="text-xl font-semibold tracking-tight">{incident.company}</h2>
-                <span className="rounded-md border border-line bg-page px-2 py-0.5 font-mono text-xs text-fg">
+                <span className="min-w-0 max-w-full break-words rounded-md border border-line bg-page px-2 py-0.5 font-mono text-xs text-fg">
                   {incident.affectedText}
                 </span>
               </div>
-              <p className="mt-3 text-sm leading-relaxed text-muted">{incident.summary}</p>
             </header>
 
-            <div className="grid gap-6 px-5 py-5 sm:px-6 lg:grid-cols-[1.15fr_1fr]">
+            <div
+              id={`incident-details-${incident.id}`}
+              hidden={!expandedIds.has(incident.id)}
+              className="grid gap-6 px-5 py-5 sm:px-6 lg:grid-cols-[1.15fr_1fr]"
+            >
+              <p className="text-sm leading-relaxed text-muted lg:col-span-2">
+                {incident.summary}
+              </p>
+
               <section aria-label="사고 경위">
                 <h3 className="text-xs font-semibold tracking-wide text-muted">사고 경위</h3>
                 <ol className="mt-3 space-y-3 border-l border-line pl-4">
