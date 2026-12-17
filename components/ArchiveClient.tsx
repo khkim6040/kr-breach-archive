@@ -326,13 +326,22 @@ export default function ArchiveClient({ incidents }: { incidents: Incident[] }) 
             id={incident.id}
             className="scroll-mt-40 overflow-hidden rounded-xl border border-line bg-surface"
           >
+            {/* 카드 상단 영역(날짜~피해 규모) 전체가 접기/펼치기 토글이다.
+                토글 버튼은 이 헤더 위에만 겹쳐 있고, 본문은 버튼 밖이라 눌러도 접히지 않는다. */}
             <header
-              onClick={() => toggleExpanded(incident.id)}
-              className={`cursor-pointer px-5 py-4 sm:px-6 ${
+              className={`relative px-5 py-4 sm:px-6 ${
                 expandedIds.has(incident.id) ? "border-b border-line" : ""
               }`}
             >
-              <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-muted">
+              <button
+                type="button"
+                onClick={() => toggleExpanded(incident.id)}
+                aria-expanded={expandedIds.has(incident.id)}
+                aria-controls={`incident-details-${incident.id}`}
+                aria-labelledby={`incident-title-${incident.id}`}
+                className="absolute inset-0 z-10 cursor-pointer"
+              />
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 pr-7 text-xs text-muted">
                 <time dateTime={incident.incidentDate} className="font-mono">
                   {formatDate(incident.incidentDate)}
                 </time>
@@ -343,38 +352,30 @@ export default function ArchiveClient({ incidents }: { incidents: Incident[] }) 
                 >
                   {severityLabel(incident.severity)}
                 </span>
-                <button
-                  type="button"
-                  onClick={(event) => {
-                    event.stopPropagation();
-                    toggleExpanded(incident.id);
-                  }}
-                  aria-expanded={expandedIds.has(incident.id)}
-                  aria-controls={`incident-details-${incident.id}`}
-                  aria-label={`${incident.company} 상세 ${expandedIds.has(incident.id) ? "접기" : "보기"}`}
-                  className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-lg border border-line bg-page px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:text-fg"
-                >
-                  {expandedIds.has(incident.id) ? "접기" : "자세히 보기"}
-                  <svg
-                    viewBox="0 0 20 20"
-                    className={`h-3.5 w-3.5 transition-transform duration-200 ${
-                      expandedIds.has(incident.id) ? "rotate-180" : ""
-                    }`}
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    aria-hidden="true"
-                  >
-                    <path d="m5 7.5 5 5 5-5" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </button>
               </div>
-              <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
-                <h2 className="text-xl font-semibold tracking-tight">{incident.company}</h2>
+              <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2 pr-7">
+                <h2
+                  id={`incident-title-${incident.id}`}
+                  className="text-xl font-semibold tracking-tight"
+                >
+                  {incident.company}
+                </h2>
                 <span className="min-w-0 max-w-full break-words rounded-md border border-line bg-page px-2 py-0.5 font-mono text-xs text-fg">
                   {incident.affectedText}
                 </span>
               </div>
+              <svg
+                viewBox="0 0 20 20"
+                className={`pointer-events-none absolute right-5 top-4 h-4 w-4 text-muted transition-transform duration-200 sm:right-6 ${
+                  expandedIds.has(incident.id) ? "rotate-180" : ""
+                }`}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                aria-hidden="true"
+              >
+                <path d="m5 7.5 5 5 5-5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </header>
 
             <div
