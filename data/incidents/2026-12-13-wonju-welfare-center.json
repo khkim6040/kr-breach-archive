@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-13-wonju-welfare-center",
+  "company": "원주시장애인종합복지관",
+  "sector": "공공·복지",
+  "incidentDate": "2026-12-13",
+  "disclosedDate": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "affectedCount": null,
+  "affectedText": "미공개(실제 개인정보 유출 여부·피해 범위 확인 중)",
+  "severity": "medium",
+  "leakedItems": [
+    "개인정보(유출 가능성, 항목 미공개)"
+  ],
+  "summary": "원주시장애인종합복지관 서버가 랜섬웨어에 감염돼 전산시스템 운영에 장애가 발생했고, 복지관이 보유 중인 개인정보의 유출 가능성을 배제할 수 없다고 안내했다. 복지관에 따르면 2026년 12월 13일 서버가 랜섬웨어에 감염돼 전산시스템 운영에 장애가 발생했으며, 복지관은 전산시스템 복구와 사실관계 파악에 나섰다. 실제 개인정보 유출 여부와 피해 범위, 유출 항목은 12월 17일 발표 시점까지 확인되지 않았다. 복지관은 만일의 가능성에 대비해 홈페이지 공지문으로 이용자들에게 상황을 안내하고 사과했으며, 추가 피해와 개인정보 유출을 막기 위한 조치를 진행하고 있다고 밝혔다.",
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "description": "복지관 서버가 랜섬웨어에 감염돼 전산시스템 운영에 장애 발생."
+    },
+    {
+      "date": "2026-12-17",
+      "description": "전산시스템 복구·피해 규모 파악 착수 사실과 홈페이지 공지 안내가 언론에 보도(내외경제TV)."
+    }
+  ],
+  "response": "랜섬웨어 감염에 따른 전산시스템 복구와 사실관계 파악에 나섰으며, 추가 피해와 개인정보 유출을 막기 위한 조치를 진행하고 있다. 만일의 가능성에 대비해 홈페이지 공지문으로 이용자에게 상황을 안내·사과했고, 확인되는 사항을 신속하게 안내하겠다고 밝혔다.",
+  "sources": [
+    {
+      "title": "원주시장애인종합복지관 2026.12 · 서버 랜섬웨어 감염 및 유출 가능성",
+      "publisher": "LeakDex",
+      "url": "https://leakdex.co.kr/incident/afdc5789-9c7e-4555-a1df-0904e6c5c96e/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "KR: Wonju disability center hit by ransomware",
+      "publisher": "DataBreaches.net",
+      "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
+      "date": "2026-12-17"
+    }
+  ]
+}
