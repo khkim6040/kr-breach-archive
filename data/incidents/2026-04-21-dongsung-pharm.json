@@ -1,0 +1,52 @@
+{
+  "id": "2026-04-21-dongsung-pharm",
+  "company": "동성제약",
+  "sector": "제약·커머스",
+  "incidentDate": "2026-04-21",
+  "disclosedDate": "2026-12-18",
+  "updatedAt": "2026-12-19",
+  "affectedCount": null,
+  "affectedText": "미공개(전체 유출 규모·영향 고객 수 비공개)",
+  "severity": "high",
+  "leakedItems": [
+    "이름",
+    "전화번호",
+    "안심번호",
+    "이메일",
+    "주소"
+  ],
+  "summary": "동성제약에서 고객 개인정보가 유출된 사실이 확인됐다. 사내 랜섬웨어 감염 사고를 조사하는 과정에서 드러났다. 동성제약은 12월 14일 사내 파일서버의 랜섬웨어 감염 사실을 확인했고, 이후 로그를 분석하는 과정에서 약 8개월 전인 4월 21일경 외부에서 권한 없이 파일서버에 접속해 고객 개인정보가 포함된 파일을 내려받은 사실을 파악했다고 12월 18일 피해자들에게 공지했다. 유출 항목은 이름, 전화번호, 안심번호, 이메일, 주소 등 5개 항목이며 실제 유출 항목은 개인별로 다를 수 있다. 전체 유출 규모와 영향받은 고객 수는 공개하지 않았고, 정확한 침입 경로와 추가 피해 여부를 조사 중이다.",
+  "timeline": [
+    {
+      "date": "2026-04-21",
+      "description": "외부인이 사내 파일서버에 권한 없이 접속해 고객 개인정보가 포함된 파일 다운로드(랜섬웨어 감염 조사 중 확인)."
+    },
+    {
+      "date": "2026-12-14",
+      "description": "사내 파일서버 랜섬웨어 감염 확인. 감염 서버 네트워크 격리·외부 접근 차단, 사내 업무용 PC 전수 점검, KISA 침해사고 신고."
+    },
+    {
+      "date": "2026-12-18",
+      "description": "피해자에게 개인정보 유출 공지. 개인정보보호위원회 신고 등 후속 조치 진행."
+    },
+    {
+      "date": "2026-12-19",
+      "description": "언론 보도."
+    }
+  ],
+  "response": "랜섬웨어 감염 확인 직후 감염된 서버를 네트워크에서 격리하고 외부 접근을 차단했으며 사내 업무용 PC를 전수 점검했다. 한국인터넷진흥원(KISA)에 침해사고를 신고하고 개인정보보호위원회 신고 등 후속 조치를 진행 중이다. 주문·택배 사칭 문자, 보이스피싱, 명의도용 등 2차 피해를 막기 위해 출처가 불분명한 전화·문자·이메일에 응하지 말고 링크를 클릭하지 말며 인증번호·개인·금융정보를 제공하지 말도록 당부했다.",
+  "sources": [
+    {
+      "title": "동성제약 2026.04 · 사내 파일서버 무단 접속 고객정보 유출",
+      "publisher": "LeakDex",
+      "url": "https://leakdex.co.kr/incident/f5fe78b9-2ccb-4dd0-8c02-2f85641083b9/",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Dong Sung Pharmaceutical confirms customer data exposure after unauthorized server access",
+      "publisher": "Kettle News",
+      "url": "https://kettlenews.com/news/2026/12/18/dong-sung-pharmaceutical-confirms-customer-data-breach-dating-back-about",
+      "date": "2026-12-18"
+    }
+  ]
+}
