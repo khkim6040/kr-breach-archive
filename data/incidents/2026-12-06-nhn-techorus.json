@@ -6,7 +6,7 @@
   "disclosedDate": "2026-12-07",
   "updatedAt": "2026-12-22",
   "affectedCount": null,
-  "affectedText": "미공개 (고객사·서비스별로 범위가 다르며 전체 규모 미집계)",
+  "affectedText": "미공개 (고객사 34곳 전체 영향, 서비스별 범위는 다르며 전체 규모 미집계)",
   "severity": "critical",
   "leakedItems": [
     "고객사 시스템 환경 정보",
