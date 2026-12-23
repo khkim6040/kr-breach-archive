@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-07-hm-korea",
+  "company": "H&M (에이치앤엠헤네스앤모리츠 코리아)",
+  "sector": "유통·패션",
+  "incidentDate": "2026-12-07",
+  "disclosedDate": "2026-12-20",
+  "updatedAt": "2026-12-23",
+  "affectedCount": null,
+  "affectedText": "미공개(반품 서비스 이용 고객 일부)",
+  "severity": "medium",
+  "leakedItems": [
+    "이름",
+    "이메일 주소",
+    "전화번호",
+    "우편주소",
+    "주문번호",
+    "주문 금액",
+    "반품 상품 정보"
+  ],
+  "summary": "H&M 한국법인(에이치앤엠헤네스앤모리츠)이 이용하는 외부 서비스 제공업체의 반품 서비스가 2026년 12월 7일 해커의 공격을 받아 일부 고객의 개인정보가 무단 조회됐다. 유출 항목은 이름, 이메일 주소, 전화번호, 우편주소, 주문번호와 주문 금액, 반품 상품 정보이며 고객별로 실제 범위는 다를 수 있다. 주민등록번호, 카드·결제 정보, 비밀번호는 사고 대상에 포함되지 않았다고 회사는 밝혔다. 회사는 12월 20일 공지했고 12월 21일 내외경제TV·글로벌E가 보도했다. 위탁업체 이름과 피해 인원은 공개되지 않았다.",
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "description": "H&M이 이용하는 외부 서비스 제공업체의 반품 서비스에 외부 공격 발생, 일부 고객 개인정보 무단 조회."
+    },
+    {
+      "date": "2026-12-20",
+      "description": "회사가 개인정보 유출 사실 공지. 주민등록번호·카드·결제 정보·비밀번호는 대상이 아니라고 설명."
+    },
+    {
+      "date": "2026-12-21",
+      "description": "내외경제TV·글로벌E가 회사 안내를 인용해 보도."
+    }
+  ],
+  "response": "공격 인지 즉시 추가 공격 차단을 위한 보안 강화 조치를 시행하고 관계 정부기관에 신고했다. 외부 업체와 협력해 정확한 경위를 조사 중이며 노출된 인증정보를 폐기·교체하고 관련 시스템의 취약점을 수정했다. 발신자 신원을 확인하기 어려운 연락·스팸과 검증되지 않은 링크에 주의하도록 당부했다.",
+  "sources": [
+    {
+      "title": "H&M Korea reports customer data breach",
+      "publisher": "내외경제TV (NBNTV Global)",
+      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029467",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "H&M 한국법인, 외부 반품업체 공격으로 고객 정보 유출",
+      "publisher": "LeakDex",
+      "url": "https://leakdex.co.kr/incident/7fbd897a-130d-45e8-aa88-4b5af53b41d4/",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "H&M 외부 반품 업체 해킹·한국 고객 정보 유출",
+      "publisher": "CyberTissue",
+      "url": "https://cybertissue.ai/2026/12/22/hm-korea-customer-breach/",
+      "date": "2026-12-22"
+    }
+  ]
+}
