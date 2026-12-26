@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-16-rebellions",
+  "company": "리벨리온 (Rebellions, AI 반도체)",
+  "sector": "IT·반도체",
+  "incidentDate": "2026-12-16",
+  "disclosedDate": "2026-12-19",
+  "updatedAt": "2026-12-26",
+  "affectedCount": null,
+  "affectedText": "미공개(고객 계정, 규모 비공개)",
+  "severity": "medium",
+  "leakedItems": [
+    "고객 아이디",
+    "이름",
+    "비밀번호 해시값",
+    "이메일 주소",
+    "계정 생성일자",
+    "계정 수정일자"
+  ],
+  "summary": "AI 반도체 스타트업 리벨리온이 2026년 12월 16~17일 외부 공격자의 비인가 접근으로 고객 개인정보 6개 항목이 유출됐다고 12월 19일 홈페이지 공지에서 밝혔다. 공격자는 탈취한 인증정보로 사내 일부 정보시스템에 접근했고, 이 과정에서 고객 아이디, 이름, 비밀번호 해시값, 이메일 주소, 계정 생성일자, 계정 수정일자가 유출됐다. 회사는 침해 계정과 접근 권한을 차단하고 긴급 보안조치와 주요 시스템 보안 강화를 완료했으며, 현재까지 고객 정보가 공개되거나 악용된 정황은 확인되지 않았다고 밝혔다. 정확한 피해 인원과 대상 시스템, 인증정보 확보 경로는 공개되지 않았다. 회사는 개인정보보호법에 따라 한국인터넷진흥원에 신고하고 유출 대상자에게 개별 통지를 완료했다고 설명했다.",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "description": "12월 16~17일 외부 공격자가 탈취한 인증정보로 일부 정보시스템에 비인가 접근, 고객 계정 정보 6개 항목 유출."
+    },
+    {
+      "date": "2026-12-19",
+      "description": "홈페이지에 '개인정보 유출 관련 안내' 공지. 계정 비밀번호 변경, 같은 비밀번호를 쓰는 다른 서비스 비밀번호 변경 권고. KISA·개인정보보호위원회 신고 및 유출 대상자 개별 통지 완료."
+    },
+    {
+      "date": "2026-12-23",
+      "description": "내외경제TV·글로벌E·LeakDex 등에서 회사 공지 내용 보도. 정확한 피해 인원, 대상 시스템, 인증정보 확보 경로는 미공개."
+    }
+  ],
+  "response": "리벨리온은 침해 계정과 접근 권한을 차단하고 해당 시스템에 긴급 보안조치를 적용했으며, 주요 시스템의 보안을 강화하는 추가 조치를 마쳤다고 밝혔다. 개인정보보호법에 따라 인지 24시간 안에 한국인터넷진흥원(KISA)에, 72시간 안에 개인정보보호위원회에 신고하고 유출 대상자에게 개별 통지를 완료했다. 고객에게 계정 비밀번호 변경과 같은 비밀번호를 쓰는 다른 서비스의 비밀번호 변경을 권고하고, 출처가 불분명한 이메일·문자메시지의 링크 클릭이나 개인정보 입력을 삼가라고 당부했다. 피해 접수·문의는 개인정보보호부서 이메일(privacy@rebellions.ai)로 받는다.",
+  "sources": [
+    {
+      "title": "Rebellions Suffers Customer Data Breach",
+      "publisher": "The Elec",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16762",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "리벨리온 정보시스템 비인가 접근·고객정보 유출",
+      "publisher": "CyberTissue",
+      "url": "https://cybertissue.ai/2026/12/24/rebellions-breach/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "리벨리온 주식회사 2026 · 비인가 접근으로 이용자 정보 유출",
+      "publisher": "LeakDex",
+      "url": "https://leakdex.co.kr/incident/a1318467-0676-42d4-99e1-b14b62057633/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "리벨리온 고객 계정 개인정보 유출",
+      "publisher": "대한민국 해킹 트래커",
+      "url": "https://hacking-tracker.live/cases/rebellions-accounts-2026/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "리벨리온, 고객정보 6개 항목 유출…탈취 인증정보로 내부 시스템 침투",
+      "publisher": "코리아스탠다드",
+      "url": "https://www.koreastandard.news/article/%EB%A6%AC%EB%B2%A8%EB%A6%AC%EC%98%A8-%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4-6%EA%B0%9C-%ED%95%AD%EB%AA%A9-%EC%9C%A0%EC%B6%9C-%ED%83%88%EC%B7%A8-%EC%9D%B8%EC%A6%9D%EC%A0%95%EB%B3%B4%EB%A1%9C-my1fpki5",
+      "date": "2026-12-24"
+    }
+  ]
+}
