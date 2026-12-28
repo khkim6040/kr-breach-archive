@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-16-kc",
+  "company": "케이씨 (KC, 반도체·디스플레이 공급장치)",
+  "sector": "제조·장비",
+  "incidentDate": "2026-12-16",
+  "disclosedDate": "2026-12-24",
+  "updatedAt": "2026-12-28",
+  "affectedCount": null,
+  "affectedText": "미공개(임직원·전 직원 및 임직원 가족 일부 포함 가능)",
+  "severity": "high",
+  "leakedItems": [
+    "이름",
+    "생년월일",
+    "사번",
+    "로그인 ID",
+    "비밀번호"
+  ],
+  "summary": "반도체·디스플레이용 가스·케미컬 공급장치 전문기업 케이씨(KC)의 업무 시스템이 외부 불법 침입으로 랜섬웨어에 감염돼 개인정보 5개 항목이 유출됐다. 케이씨는 2026년 12월 24일 공지에서 12월 16일 오후 1시경 외부 불법 침입으로 업무 시스템이 랜섬웨어에 감염돼 개인정보가 유출됐고, 7일이 지난 12월 23일 오후 5시경 유출 사실을 인지했다고 밝혔다. 유출이 확인된 항목은 이름, 생년월일, 사번, 로그인 ID, 비밀번호 등 5개다. 비밀번호의 암호화 여부, 공격 경로, 유출 인원, 랜섬웨어 조직·요구 여부는 공개되지 않았다. 회사는 침해 시스템을 격리하고 불법 IP 접근을 차단했으며, 외부 접근을 차단하고 재개 시 모든 계정의 비밀번호를 초기화할 방침이다. 내외경제TV가 12월 24일 보도했다.",
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "description": "오후 1시경 외부 불법 침입으로 업무 시스템이 랜섬웨어에 감염, 개인정보 유출."
+    },
+    {
+      "date": "2026-12-23",
+      "description": "오후 5시경 개인정보 유출 사실 인지."
+    },
+    {
+      "date": "2026-12-24",
+      "description": "케이씨 홈페이지 공지 게시. 외부 접근 차단, KISA 신고, 개별 통지 및 홈페이지 게시로 통지 갈음."
+    }
+  ],
+  "response": "침해 시스템을 격리하고 불법 IP 접근을 차단했으며 외부 서비스 접속을 차단해 유출된 비밀번호로 접속할 수 없게 했다. 외부 접속 재개 시 모든 계정의 비밀번호를 초기화하도록 할 방침이다. 한국인터넷진흥원(KISA)에 침해사고·개인정보 유출을 신고해 조사 중이며, 유출이 확인된 정보주체에게 개별 통지하고 연락처를 확인할 수 없는 전 직원·임직원 가족 등은 홈페이지 공지로 개별 통지를 갈음한다. 손해 접수 시 사실확인 후 내부 보상 절차에 따라 처리하겠다고 밝혔다.",
+  "sources": [
+    {
+      "title": "KC reports data leak after ransomware attack",
+      "publisher": "내외경제TV(NBNTV Global)",
+      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029681",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "케이씨 업무 시스템 랜섬웨어 침해 · 개인정보 유출 확인",
+      "publisher": "대한민국 해킹 트래커",
+      "url": "https://hacking-tracker.live/cases/kc-kct-ransomware-2026-12/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "KC Ransomware Attack: Employee Logins and Passwords Leaked",
+      "publisher": "BreachHistory",
+      "url": "https://breachhistory.com/blog/kc-korea-ransomware-data-breach-december-2026",
+      "date": "2026-12-24"
+    }
+  ]
+}
