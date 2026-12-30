@@ -4,7 +4,7 @@
   "sector": "유통·가구",
   "incidentDate": "2026-10-09",
   "disclosedDate": "2026-12-22",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "affectedCount": null,
   "affectedText": "미공개(2020년 4월~2023년 12월 상품 리뷰 작성 국내 고객)",
   "severity": "medium",
@@ -38,6 +38,18 @@
     {
       "date": "2026-12-22",
       "description": "이케아코리아 국내 고객 안내문 확인·보도(피플워치·뉴시스 등)."
+    },
+    {
+      "date": "2026-12-17",
+      "description": "미국 뉴욕 남부연방지방법원에 Yotpo를 상대로 집단소송 제기(ICE 보도). 가디언 인용 유출 통지 업체 80곳 이상."
+    },
+    {
+      "date": "2026-12-20",
+      "description": "이케아코리아, 개인정보보호위원회에 신고(컨슈머와이드가 회사 답변으로 확인). 국내 피해 인원은 수치를 밝히기 어렵다고 답변."
+    },
+    {
+      "date": "2026-12-22",
+      "description": "해외 피해 규모 공개: 벨기에 약 93만 5천 명(ITdaily), 스위스 약 72만 3천 명(SWI swissinfo)."
     }
   ],
   "response": "욧포는 외부 보안 전문가와 조사해 무단 접근을 차단하고 필요한 조치를 완료했다고 이케아에 보고했으며, 이케아는 서비스 제공업체와 협력해 사고 경위와 영향 범위를 확인하고 있다고 밝혔다. 개인정보 보호 기관에 사고를 신고했고, 이케아를 사칭한 이메일과 주문·환불·보증·배송 관련 예상치 못한 메시지의 링크·첨부파일을 열지 말고 고객지원센터에 문의하도록 당부했다.",
@@ -59,6 +71,18 @@
       "publisher": "대한민국 해킹 트래커",
       "url": "https://hacking-tracker.live/cases/yotpo-ikea-korea-2026/",
       "date": "2026-12-22"
+    },
+    {
+      "title": "이케아 고객정보 유출, 한국도 피해…외부업체 시스템 약 두 달간 무단 접근",
+      "publisher": "지이코노미",
+      "url": "https://www.geconomy.co.kr/mobile/article.html?no=327115",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "이케아코리아 개인정보 유출 해명 '속 빈 강정'…규모·보상·대책 다 빠졌다",
+      "publisher": "컨슈머와이드",
+      "url": "https://www.consumerwide.com/news/articleView.html?idxno=67691",
+      "date": "2026-12-23"
     }
   ]
 }
