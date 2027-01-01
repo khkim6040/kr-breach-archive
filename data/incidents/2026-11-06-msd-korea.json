@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-06-msd-korea",
+  "company": "한국MSD (AG MedNet 주디 플랫폼)",
+  "sector": "제약·바이오",
+  "incidentDate": "2026-11-06",
+  "disclosedDate": "2026-12-31",
+  "updatedAt": "2027-01-01",
+  "affectedCount": null,
+  "affectedText": "미공개(플랫폼 사용자 계정, 국내 피해 인원 미공개)",
+  "severity": "high",
+  "leakedItems": [
+    "이름",
+    "사용자명",
+    "이메일 주소",
+    "소속기관",
+    "비밀번호(해시)",
+    "전화번호",
+    "우편주소",
+    "보안 확인 질문 및 답변"
+  ],
+  "summary": "한국MSD가 임상시험에 활용하는 외부 전자 임상평가판정 관리 플랫폼 '주디(Judi)'에서 사이버 보안 사고가 발생해 사용자 개인정보가 유출됐다. 미국 AG MedNet이 운영하는 주디와 연동된 외부 접속용 구형 서버의 취약점을 악용해 권한 없는 제3자가 한국시간 2026년 11월 6일 오전 5시 31분경 무단 접근해 사용자 계정 정보를 복사했다. 유출 항목은 이름, 사용자명, 이메일 주소, 소속기관, 해시 처리된 비밀번호, 가입 시 입력한 전화번호와 우편주소, 보안 확인 질문 및 답변이다. 한국MSD는 사고 발생 55일 뒤인 12월 31일 홈페이지에 안내문을 게시했으며, 전체 유출 규모와 국내 피해 인원은 공개되지 않았다. 임상시험 참여 환자의 의료정보나 미공개 임상시험 데이터 유출 여부는 확인되지 않았다. 한국로슈도 AG MedNet을 임상시험 영상 관련 위탁업체로 명시하고 있으나 피해 여부는 확인되지 않았다.",
+  "timeline": [
+    {
+      "date": "2026-11-06",
+      "description": "오전 5시 31분경(한국시간) 권한 없는 제3자가 AG MedNet 주디 플랫폼과 연동된 구형 서버 취약점을 악용해 무단 접근·사용자 계정 정보 복사."
+    },
+    {
+      "date": "2026-12-31",
+      "description": "한국MSD 홈페이지에 'AG MedNet 정보보안 사고로 인한 개인정보 유출에 관한 안내' 게시. 뉴데일리 보도."
+    }
+  ],
+  "response": "AG MedNet은 사고 인지 직후 침입 경로 서버 가동을 중단하고 전체 계정 비밀번호를 일괄 초기화했으며, 서버를 새로 구축해 인터넷 접근을 차단하고 권한을 조정했다. 한국MSD는 AG MedNet과 협력해 대응하며 임상시험을 언급하거나 로그인 정보를 요구하는 연락에 주의하도록 당부하고 손해배상 청구·개인정보 분쟁조정 등 구제 절차를 안내했다.",
+  "sources": [
+    {
+      "title": "한국MSD도 개인정보 유출 … 빅파마 이용 글로벌 임상 플랫폼마저 뚫렸다",
+      "publisher": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "MSD Korea reports data leak after global clinical trial platform used by pharma hacked",
+      "publisher": "NewDaily",
+      "url": "https://global.newdaily.co.kr/en/article/2026/12/31/2026123150294.html",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "한국엠에스디㈜ 2026.11 · 연동 서버 취약점 통한 사용자 정보 유출",
+      "publisher": "LeakDex",
+      "url": "https://leakdex.co.kr/incident/e08dcc94-3058-4b26-80e5-4276b1a3c562/",
+      "date": "2026-12-31"
+    }
+  ]
+}
